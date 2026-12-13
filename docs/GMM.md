@@ -53,7 +53,7 @@ python -m experiments.second_truncated
 
 A full rerun creates several GB of intermediate files under `runs/`.
 
-## Evaluate the published schedules
+## Evaluate the fitted schedules
 
 To replay MAIN repeat 0, create `runs/gmm_main/replay/repeat_0/` and copy the [selected schedules](../results/frozen/gmm_main/repeat_0/selected_schedules.json) there. Pass the archived pre-fit diagnostic, which checks the config and core source against the original run.
 

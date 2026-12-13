@@ -1,6 +1,6 @@
-# Archived results
+# Saved results
 
-The figure and table scripts read the final report's archived results in `report_data/`. New runs write to `runs/`.
+The figure and table scripts read the saved results in `report_data/`. New runs write to `runs/`.
 
 | Report output | Experiment stage | Data used |
 | --- | --- | --- |
