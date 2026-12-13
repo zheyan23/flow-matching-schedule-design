@@ -1,4 +1,4 @@
-"""Fit the frozen formal GMM schedules using fit and validation data only."""
+"""Fit GMM schedules and use validation draws to choose restarts."""
 
 import csv
 from datetime import datetime, timezone

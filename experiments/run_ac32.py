@@ -300,7 +300,7 @@ def compare(config, field, device, dtype, output, dataset):
     })
     flush_arrays()
 
-    # The test split is instantiated only after selection and its manifest are frozen.
+    # Draw the test split after saving the selected schedules.
     test = make_split("test")
     test_ref, ref_failed = reference("test", test, ref_steps)
     fine_ref, fine_failed = reference("test_refinement", test[:config["probe_samples"]], 2 * ref_steps)

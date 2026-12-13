@@ -22,7 +22,7 @@ class AllenCahnVelocity(nn.Module):
 
 
 def load_velocity(unet_path, checkpoint_path, *, device, dtype):
-    """Use the author's external architecture and the white-noise wrapper settings."""
+    """Load and freeze the upstream U-Net for the white-noise checkpoint."""
     spec = spec_from_file_location("allen_cahn_unet", unet_path)
     module = module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -140,7 +140,7 @@ def rk4(field, schedule, z, n_steps, *, leading=False):
 
 @torch.no_grad()
 def leading_dop853(field, schedule, z, rtol, *, max_step=0.05):
-    """Integrate the same augmented ODE with adaptive double-precision steps."""
+    """Integrate the augmented ODE with a float64 DOP853 state and a Torch RHS in z.dtype."""
     from scipy.integrate import solve_ivp
 
     initial = torch.cat((z, torch.zeros_like(z)), dim=-1)

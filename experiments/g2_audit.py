@@ -69,7 +69,7 @@ def _audit_restart(receipt, cell, repeat, trace_path, validation_atol, validatio
 
 
 def write_g2_audit(config, output_dir):
-    """Write restart diagnostics from completed atomic receipts, including partial G2."""
+    """Summarize completed restarts, even if the run is unfinished."""
     root = Path(output_dir)
     num = config["numerics"]
     rows = []

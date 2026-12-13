@@ -276,8 +276,8 @@ def run_g1(config, output, *, selected=None, prefit_directory=None, inputs=None)
     relevant = {"LEAD": "J", "BOUND": "B", "LIP": "A2"}
     selecting_checks = (r for r in objective_rows if selected is None or
                         r["objective"] in ("J", "J_schedule", relevant[r["schedule"]]))
-    # The directional expansion is tested for every post-fit schedule. A near-two
-    # slope is supporting evidence, while resolution and correctness are the gate.
+    # Require a second-order window before fitting. After fitting, report the
+    # observed orders and require the numerical and objective checks to pass.
     passed = (numerical_passed and (selected is not None or convergence_passed)
               and all(r["passed"] for r in selecting_checks) and all(s["bound_check"] for s in summaries))
     costs += reference_costs

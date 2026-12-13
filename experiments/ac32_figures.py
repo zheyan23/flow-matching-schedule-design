@@ -28,7 +28,7 @@ def plot_figures(
     endpoints: dict[tuple[str, int], np.ndarray],
     dataset: np.ndarray | None = None,
 ):
-    """Save figures from archived test endpoints and an optional reference dataset."""
+    """Plot endpoint RMSE, field profiles, and an optional spatial-mean histogram."""
     output.mkdir(parents=True, exist_ok=True)
     budgets = sorted({row["nfe"] for row in rows})
     figure, axis = plt.subplots(figsize=(6.4, 3.7), layout="constrained")
