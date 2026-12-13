@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "bank_sha256": "b9a64427d4de7659beb665222ef562f529881a271455806cefe9c726a1dd160b",
+  "selection_sha256": "6abe997b1b7b98e930dce4db5d45131d238bd026276830f2c3125e72133c8e06",
+  "source_count": 97,
+  "candidate_count": 97,
+  "n_diagnostic_samples": 2048,
+  "n_bootstrap": 500,
+  "diagnostic_failed_candidate_budgets": 0,
+  "diagnostic_reference_setup_this_run_seconds": 0.011324900027830154,
+  "diagnostic_artifacts_bytes": 1652124176,
+  "B_over_sqrt_J_min": 11.79409447535125,
+  "B_over_sqrt_J_median": 39.15935150852453,
+  "B_over_sqrt_J_max": 108.54722855347173,
+  "max_unresolved_fraction_non_tied": 0.12736254295532645,
+  "candidate_stage_seconds_total": {
+    "validation": {
+      "lead_seconds": 24.315212400164455,
+      "bound_seconds": 20.313285999989603,
+      "lip_seconds": 1.8471065002959222,
+      "all_euler_seconds": 5.130043601151556,
+      "bootstrap_seconds": 0
+    },
+    "diagnostic": {
+      "lead_seconds": 24.154009399935603,
+      "bound_seconds": 20.895786000124644,
+      "lip_seconds": 1.87371580011677,
+      "all_euler_seconds": 4.969538900477346,
+      "bootstrap_seconds": 5.733526900061406
+    }
+  },
+  "process_peak_rss_mib": 371.88671875,
+  "elapsed_this_run_seconds": 120.53584790002787
+}

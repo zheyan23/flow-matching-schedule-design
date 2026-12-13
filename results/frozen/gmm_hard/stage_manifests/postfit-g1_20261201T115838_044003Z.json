@@ -1,0 +1,208 @@
+{
+  "stage": "postfit-g1",
+  "repeat": null,
+  "started_utc": "2026-12-01T11:58:38.044003+00:00",
+  "status": "completed",
+  "config_sha256": "9c89f3ac6d1ddb4543b5ca360dd86d4378a3bed6f5a055618e46f4a8e5ea6abf",
+  "plan_sha256": "ff6b1aa1627a43467a5c87995f8643de519fc51006c965b58bfdfd12e496cd34",
+  "prefit_status_sha256": "6b66e53a8fd9026f2f95693087c0342359240d178031564026c202609f4b1023",
+  "source_sha256": {
+    "src/flow_schedule/__init__.py": "f0dfb77d7694450985716b595b2da2ca630bd4e45ed226979fa4965ebdf76ea1",
+    "src/flow_schedule/gmm.py": "af051884b5d981bc5274341964bd6d186197168de983498a9fa4f2da172ddbad",
+    "src/flow_schedule/objectives.py": "7f731364c2967d74fe2d198337cecd70dda4afea3c4c601428b1ca13062c3f4c",
+    "src/flow_schedule/protocol.py": "9e46fc052ad7c5710f9822a7235d0a43444471812716edee32699453d8517523",
+    "src/flow_schedule/schedule.py": "1c363cc85069bd4e39b88833abb9def118a19275e8abf27825001dda9ee7cc8e",
+    "src/flow_schedule/second.py": "da221d30a0d57513f4e65fc97bb67dc33567c1d031a7b7a324008ed9431e8e42",
+    "experiments/g1.py": "8f855e741dffa69696389db7e6b5d38eebc97974c064059730df23669621e35b",
+    "experiments/g2_audit.py": "ef55da12da814c08b27bdc70ddd8de9c20dd145476da6b54300ea6cc358f44a6",
+    "experiments/g2_eval.py": "8f1d0802a0aadcab4fa906fb82cf32275bf2cdd0d579fc314042559d5c58ca0e",
+    "experiments/g2_fit.py": "0045322feb5ba05df72be842b44e8ad32b2c637a2bff5e783b8e2ff254896ce7",
+    "experiments/g3.py": "4adb63a185650d3fb975f51b782aacf72f50dc98722d6f41a53c50f12b7c6766",
+    "experiments/pilot.py": "6984f1ee2bfaa2e9a1d8c5fa82e506dea4e58ae9930f56b50a7be9ae2eecdfdb",
+    "experiments/plot_style.py": "2c5d7881f351e324855530a8be1fe790e0189fbcee3bd5a39f43bfec799ac467",
+    "experiments/report_robustness.py": "5bb521d73b439aa5abc148ac5eda2ae6d4a87cf5388045ab94695c70ca7d24e0",
+    "experiments/robustness_holdout_reference.py": "776ef34e852dd1961012c21a161928af139c136f2f77ce7ff83ed0791c56afcb",
+    "experiments/robustness_reference.py": "c103a1ef6bdee02243ed7ef19128767225bebe3e0f7c0a01cf911096b5541e8e",
+    "experiments/run_formal.py": "83ea34e3cb579ae7cbd409719d48fa5dcfaf32803ca6a250182d7b08ec86dd3a",
+    "experiments/run_gmm.py": "933721730cca8e2f0783ed8bb30d158b9982f213c49d6ee2cb1096b8c9d51856",
+    "experiments/run_second.py": "a2f5466c558576b3e4af39115a586086239d2f4409a95867502822370ca830ea",
+    "experiments/second_cost.py": "d1d8e64895680a84b9b596f7764f6cb001faab877ad0c5093ed5ca9b37711f16",
+    "experiments/second_g1.py": "27b6e3cfa7db8795f221f2e4792b3b039ef715a122038b04f61f5c276ecb4bfa",
+    "experiments/second_rank.py": "671bd927521faff38f02f18b575b18a652baf21d2dcb7704a6d0695584844a00",
+    "experiments/second_truncated.py": "a15b7e76916182470bad2ae3489550515af76e7d0a40554536395f67ce374259"
+  },
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "logical_cpus": 16,
+  "dependencies": {
+    "PyYAML": "6.0.4",
+    "Pygments": "2.21.0",
+    "colorama": "0.4.6",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "25.3",
+    "pluggy": "1.7.0",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "chen_reference_head": "664c4e97814198e76d6027c46b157af5f5122ef6",
+  "seeds": {
+    "fit": [
+      20261201,
+      1,
+      2,
+      0,
+      10
+    ],
+    "validation": [
+      20261201,
+      1,
+      2,
+      0,
+      20
+    ],
+    "final_test": [
+      20261201,
+      1,
+      2,
+      0,
+      30
+    ],
+    "target": [
+      20261201,
+      1,
+      2,
+      0,
+      40
+    ],
+    "starts": [
+      20261201,
+      1,
+      2,
+      0,
+      50
+    ],
+    "sobol": [
+      20261201,
+      1,
+      2,
+      0,
+      60
+    ],
+    "ranking": [
+      20261201,
+      1,
+      2,
+      0,
+      70
+    ],
+    "g1": [
+      20261201,
+      1,
+      2,
+      0,
+      71
+    ],
+    "bootstrap": [
+      20261201,
+      1,
+      2,
+      0,
+      80
+    ],
+    "marginal_fit": [
+      20261201,
+      1,
+      2,
+      0,
+      110
+    ],
+    "marginal_validation": [
+      20261201,
+      1,
+      2,
+      0,
+      120
+    ],
+    "marginal_ranking": [
+      20261201,
+      1,
+      2,
+      0,
+      170
+    ],
+    "g1_marginal": [
+      20261201,
+      1,
+      2,
+      0,
+      171
+    ],
+    "pilot_fit": [
+      20261201,
+      1,
+      2,
+      0,
+      210
+    ],
+    "pilot_validation": [
+      20261201,
+      1,
+      2,
+      0,
+      220
+    ],
+    "pilot_holdout": [
+      20261201,
+      1,
+      2,
+      0,
+      230
+    ],
+    "profile": [
+      20261201,
+      1,
+      2,
+      0,
+      240
+    ],
+    "pilot_marginal_fit": [
+      20261201,
+      1,
+      2,
+      0,
+      310
+    ],
+    "pilot_marginal_validation": [
+      20261201,
+      1,
+      2,
+      0,
+      320
+    ],
+    "profile_marginal": [
+      20261201,
+      1,
+      2,
+      0,
+      340
+    ]
+  },
+  "finished_utc": "2026-12-01T11:58:55.825000+00:00"
+}

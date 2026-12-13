@@ -1,0 +1,46 @@
+{
+  "sha256": "b791b74e1fdc1a6772de49e0976e33478312b383b02847e61586a1144e3132b3",
+  "reference_seconds": {
+    "fit_reference_seconds": 0.003961500013247132,
+    "fit_reference_refined_seconds": 0.0031408999930135906,
+    "validation_reference_seconds": 0.004727100022137165,
+    "validation_reference_refined_seconds": 0.004603100009262562
+  },
+  "streams": {
+    "fit": [
+      20261201,
+      1,
+      2,
+      0,
+      10
+    ],
+    "validation": [
+      20261201,
+      1,
+      2,
+      0,
+      20
+    ],
+    "marginal_fit": [
+      20261201,
+      1,
+      2,
+      0,
+      110
+    ],
+    "marginal_validation": [
+      20261201,
+      1,
+      2,
+      0,
+      120
+    ],
+    "starts": [
+      20261201,
+      1,
+      2,
+      0,
+      50
+    ]
+  }
+}

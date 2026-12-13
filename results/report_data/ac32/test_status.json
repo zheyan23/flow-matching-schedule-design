@@ -1,0 +1,7 @@
+{
+  "reference_refinement_passed": true,
+  "reference_difference": 1.284457619115362e-05,
+  "reference_probe_size": 4,
+  "minimum_reported_rmse": 0.026422951954820206,
+  "failed_method_samples": 0
+}

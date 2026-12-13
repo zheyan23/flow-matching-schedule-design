@@ -1,0 +1,3 @@
+scenario,candidate,samples,rk4_steps,lead_median_seconds,second_median_seconds,additional_median_seconds,second_to_lead_time_ratio,terminal_w_difference_rmse,terminal_endpoint_difference_rmse
+identity,candidate_000,2048,1024,0.45515850000083447,1.083468199998606,0.6283096999977715,2.3804195681210385,0.0,0.0
+archived_G3_LEAD,candidate_064,2048,1024,0.48098900000331923,1.126284099998884,0.6452950999955647,2.341600535544704,0.0,0.0

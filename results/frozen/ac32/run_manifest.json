@@ -1,0 +1,91 @@
+{
+  "stage": "compare",
+  "started_utc": "2026-12-12T15:34:15.824925+00:00",
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "gpu": null,
+  "numerical_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "CUBLAS_WORKSPACE_CONFIG": null
+  },
+  "versions": {
+    "torch": "2.10.0",
+    "numpy": "2.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.6",
+    "PyYAML": "6.0.3",
+    "einops": "0.8.1",
+    "tqdm": "4.67.1"
+  },
+  "config_sha256": "d898533da9a97a56500434e69817adea84783b13de9387ffc16901c84ce49380",
+  "source_sha256": {
+    "experiments/run_ac32.py": "e001c74daeec2d69a5de2872e955ad799de10b0d0cfe0617a5277b45206c3805",
+    "experiments/ac32_figures.py": "b3d47e81e3a9a4559300500317699b9e9a0845b532b2a2374f41aaf6d1313189",
+    "src/flow_schedule/allen_cahn.py": "2be46509409c7fea2dd88f1d06e15d1d812f0f55b22e71db33252ee071a7f247",
+    "src/flow_schedule/schedule.py": "1c363cc85069bd4e39b88833abb9def118a19275e8abf27825001dda9ee7cc8e",
+    "src/flow_schedule/protocol.py": "9e46fc052ad7c5710f9822a7235d0a43444471812716edee32699453d8517523"
+  },
+  "action_plan_sha256": "902ea9ab0541eddd987c29c3d50dfbb847b22982d3798685269491b82fb5ec1c",
+  "upstream_git_head": "664c4e97814198e76d6027c46b157af5f5122ef6",
+  "upstream_sha256": "f957b5c904ed937d01e65f5023602241920e81dc5a13548e78c12ca806cab926",
+  "zenodo_record": "10.5281/zenodo.15708250",
+  "zenodo_metadata_sha256": "a0ccf22ef2dc4933a7980e18b7ee154c554650e26732f5c420d2c12417f74a06",
+  "license": "cc-by-4.0",
+  "checkpoint": {
+    "sha256": "51b8519e1a2bc274f67f8497ea71f2bff6ebe712ded71ca1cef40eb5b50b7890",
+    "zenodo_checksum": "md5:fd677abaa615567560bdedbeb980e930",
+    "bytes": 4343020,
+    "url": "https://zenodo.org/api/records/15708250/files/dim32_white_noise_model_trained50000steps.pth/content"
+  },
+  "stream_seed_tuples": {
+    "sobol": [
+      6180,
+      32,
+      32,
+      0,
+      0
+    ],
+    "probe": [
+      6180,
+      32,
+      32,
+      0,
+      1
+    ],
+    "calibration": [
+      6180,
+      32,
+      32,
+      0,
+      2
+    ],
+    "validation": [
+      6180,
+      32,
+      32,
+      0,
+      3
+    ],
+    "test": [
+      6180,
+      32,
+      32,
+      0,
+      4
+    ],
+    "bootstrap": [
+      6180,
+      32,
+      32,
+      0,
+      5
+    ]
+  },
+  "gate_sha256": "1e42f85ecc96b8e8774655004e54cb9cbda1ccdf7062cc3daf04d979a24c04bc",
+  "scale": "exploratory",
+  "passed": true,
+  "finished_utc": "2026-12-12T15:54:53.428064+00:00",
+  "process_peak_rss_bytes": 426434560
+}

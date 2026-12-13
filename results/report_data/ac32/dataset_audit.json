@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "dataset": {
+    "creator": "Yifan Chen",
+    "record": "https://doi.org/10.5281/zenodo.15708250",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/api/records/15708250/files/AllenCahn1D_grid32_samples.npy/content",
+    "published_size_bytes": 87120128,
+    "published_md5": "04a71bdc3155770102e841883946fde6",
+    "header": {
+      "version": [
+        1,
+        0
+      ],
+      "shape": [
+        66,
+        5000,
+        33
+      ],
+      "dtype": "<f8",
+      "fortran_order": false,
+      "data_offset_bytes": 128
+    },
+    "first_leading_group_audit": {
+      "sample_count": 5000,
+      "source_byte_range_inclusive": [
+        128,
+        1320127
+      ],
+      "sha256": "23333ac0103c531312a8cca3f0b589f5191b73fabfbb44ad769bd61aace2fa21",
+      "finite": true,
+      "equal_first_and_last_site_count": 0,
+      "first_minus_last_rms": 0.9363005113297157,
+      "nearest_neighbor_increment_rms": 0.17584815226033548,
+      "consecutive_identical_row_fraction": 0.0,
+      "within_group_modeled_coordinate_mean_lag_correlation": {
+        "1": 0.018235078723833516,
+        "10": 0.023246700577561556,
+        "100": -0.009111029059730363
+      }
+    },
+    "array_axes": "Consistent with walker, stored draw, spatial point in the cited sampler. Publication supplies no array-axis metadata.",
+    "grid": "Cited sampler uses natural boundary conditions and x_j = j/32 for j=0,...,32. Observed endpoints are distinct. Checkpoint uses j=0,...,31.",
+    "preprocessing": "Notebook flattens the two leading dimensions, keeps columns 0 through 31 and casts to float32 without normalization.",
+    "independence": "The paper describes ensemble MCMC. Exact run, burn-in, thinning, ensemble membership and checkpoint train/test provenance remain unspecified.",
+    "author_notebook_first_test_batch_audit": {
+      "first_flattened_row": 297000,
+      "sample_count": 5000,
+      "source_byte_range_inclusive": [
+        78408128,
+        79728127
+      ],
+      "retrieved_contiguous_payload_sha256": "48dfc37413db357d0dcdeac7c3f8cae44c3e024e160993cc7e28d2d39fdfd852",
+      "finite": true,
+      "equal_first_and_last_site_count": 0,
+      "first_minus_last_rms": 0.9191659406867894,
+      "nearest_neighbor_increment_rms": 0.17606753842419712,
+      "positive_coordinate_mean_fraction": 0.5004,
+      "mean_dft_power_bins_0_through_16": [
+        0.719984212121166,
+        0.04342639655119578,
+        0.011663490155196882,
+        0.005192912926613249,
+        0.0030737818850755287,
+        0.002019201532919353,
+        0.001434180595590007,
+        0.0011064204466599674,
+        0.0008950315880877198,
+        0.0007505244523663134,
+        0.0006572433850318286,
+        0.0005892047321540702,
+        0.0005239706388069763,
+        0.0004926113320186141,
+        0.0004667536670395804,
+        0.0004430767858546976,
+        0.00044407126979188576
+      ],
+      "published_spectrum_rms_relative_difference": 0.03403903441793414,
+      "published_spectrum_maximum_relative_difference": 0.060159856824922905,
+      "selection": "White-noise notebook's 0.9 flattened split and first 5,000-row plotting batch. This is a raw range audit, with whole-file verification recorded separately if completed."
+    },
+    "full_file_audit": {
+      "path": "checkpoints/ac32/AllenCahn1D_grid32_samples.npy",
+      "sha256": "132a6910167bc8f692dbc93fdf2e0450bafe83a82a9f841e08877e2a32c04eab",
+      "published_md5_matches": true,
+      "original_range_hashes_match": true,
+      "sample_count": 330000,
+      "finite": true,
+      "equal_endpoints": 0,
+      "first_minus_last_rms": 0.9189864574873428,
+      "nearest_neighbor_increment_rms": 0.17581581312306166,
+      "positive_coordinate_mean_fraction": 0.499730303030303,
+      "within_leading_group_mean_lag_correlation": {
+        "1": 0.0029282632704470744,
+        "10": -0.0007031157525084935,
+        "100": -0.00015591032934931924
+      },
+      "between_leading_group_mean_same_index_absolute_correlation": {
+        "median": 0.009154390611244751,
+        "maximum": 0.048505881775458046
+      }
+    },
+    "transfer": {
+      "method": "Byte-range requests to the Zenodo API content URL, followed by published size and MD5 verification.",
+      "range_count": 67,
+      "direct_transfer_bytes_before_short_response": 2950824,
+      "repaired_range_bytes_inclusive": [
+        30360000,
+        31679999
+      ],
+      "repaired_suffix_bytes_inclusive": [
+        31606448,
+        31679999
+      ]
+    }
+  },
+  "references": {
+    "generative_paper": "https://arxiv.org/html/2509.01629v3#S4.SS3",
+    "sampler_paper": "https://arxiv.org/html/2505.02987",
+    "reference_sampler": "https://github.com/yifanc96/AffineInvariantSamplers/blob/initial-samplers/experiments_Allen-Cahn.py",
+    "reference_sampler_git_blob": "bd207d799c979781922bc762e8dada337a194370",
+    "generative_repository_commit": "664c4e97814198e76d6027c46b157af5f5122ef6",
+    "white_noise_notebook_git_blob": "57c151dac19d7b7f9b952b4b74843c51e137bda5",
+    "published_dft_summary": {
+      "path": "references/GenerativeDynamics-NumericalDesign/Allen-Cahn/results/AllenCahn-res32-truth.pt",
+      "git_blob": "a2fbf0fc7513161bd0a0b1a279866bca2fa6984e",
+      "sha256": "d83dde9162e70dbd2879c107250871eda10c0f8cb3747fe55689e7656c58b3d1",
+      "definition": "Empirical mean squared coefficients from a forward-normalized DFT of the modeled 32-coordinate fields. This statistic is available in the pinned upstream repo."
+    }
+  }
+}

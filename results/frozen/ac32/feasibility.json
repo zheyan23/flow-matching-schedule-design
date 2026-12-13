@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "recommended_scale": "exploratory",
+  "checks": [
+    {
+      "schedule": 0,
+      "theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "derivative_relative_error": 2.0827930909512002e-10,
+      "endpoint_forward_and_jvp_finite": true,
+      "schedule_valid": true,
+      "endpoint_difference": 4.0664096597706495e-07,
+      "endpoint_difference_over_euler_error": 1.2291014708447423e-05,
+      "auxiliary_w_relative_error": 1.0358836052719078e-05,
+      "auxiliary_J_relative_error": 1.4500580849174938e-05,
+      "coarse_augmented_endpoint_difference": 5.430318921275994e-07
+    },
+    {
+      "schedule": 1,
+      "theta": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "derivative_relative_error": 9.788066648985733e-11,
+      "endpoint_forward_and_jvp_finite": true,
+      "schedule_valid": true,
+      "endpoint_difference": 5.506016338994177e-07,
+      "endpoint_difference_over_euler_error": 1.6642329098575422e-05,
+      "auxiliary_w_relative_error": 1.1238717502052794e-05,
+      "auxiliary_J_relative_error": 1.4064630164067893e-05,
+      "coarse_augmented_endpoint_difference": 4.5177792343377586e-07
+    }
+  ],
+  "reference_difference": 1.1893833921001778e-05,
+  "euler_error_at_max_nfe": 0.03308440967836341,
+  "reference_difference_over_euler_error": 0.0003594996566851282,
+  "projected_seconds": {
+    "full": 3371.9979489000225,
+    "exploratory": 1724.5485925000119
+  }
+}

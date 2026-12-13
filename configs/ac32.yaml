@@ -1,0 +1,47 @@
+master_seed: 6180
+experiment_code: 32
+case:
+  code: 32
+streams:
+  sobol: 0
+  probe: 1
+  calibration: 2
+  validation: 3
+  test: 4
+  bootstrap: 5
+schedule:
+  bounds:
+  - -1
+  - 1
+ranking: &id001
+  sobol_power: 4
+  retained_sobol: 16
+counts: &id002
+  calibration: 16
+  validation: 32
+  test: 128
+exploratory:
+  ranking: *id001
+  counts: *id002
+budgets:
+- 8
+- 16
+- 32
+- 64
+shortlist: 3
+bootstrap_replicates: 1000
+batch_size: 32
+threads: 2
+dtype: float32
+device: cpu
+reference_steps: 256
+auxiliary_rtol: 0.0001
+auxiliary_max_step: 0.05
+probe_samples: 4
+reference_relative_tolerance: 0.01
+auxiliary_relative_tolerance: 0.001
+derivative_relative_tolerance: 0.0001
+max_projected_seconds: 2700
+upstream: references/GenerativeDynamics-NumericalDesign/Allen-Cahn/unet1D.py
+checkpoint: checkpoints/ac32/dim32_white_noise_model_trained50000steps.pth
+zenodo_metadata: checkpoints/ac32/zenodo-15708250.json

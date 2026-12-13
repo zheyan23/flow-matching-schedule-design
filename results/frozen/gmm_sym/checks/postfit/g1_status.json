@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "convergence_passed": true,
+  "samples": 2048,
+  "reference_coordinate_max_abs_dop853_difference": 5.394573676653636e-13,
+  "reference_rmse_dop853_difference": 4.462215893521663e-14,
+  "reference_floor_rmse": 4.297080359353706e-13,
+  "resolved_second_order_intervals": {
+    "LEAD": 7,
+    "BOUND": 7,
+    "LIP": 7
+  },
+  "schedule_checks": [
+    {
+      "schedule": "LEAD",
+      "theta": [
+        0.9997753839995484,
+        -0.9995915396769235,
+        -1.0,
+        -0.62670023493153
+      ],
+      "J": 8.25766810524745,
+      "sqrt_J": 2.873615859026298,
+      "A2": 2.2196320867366763,
+      "B": 359.7316565430044,
+      "B_se_delta_method": 2.0524437358649337,
+      "sqrt_J_se_delta_method": 0.04180571210255575,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 4.881788545257953e-12,
+      "refined_w_disagreement_rmse": 1.299384377948063e-09
+    },
+    {
+      "schedule": "BOUND",
+      "theta": [
+        0.9995038700356909,
+        -0.3869980865069796,
+        0.4933482372201897,
+        0.7150001449234221
+      ],
+      "J": 189.84239171001718,
+      "sqrt_J": 13.77833051243935,
+      "A2": 2.141353330838532,
+      "B": 209.3731100158398,
+      "B_se_delta_method": 1.0945208734226521,
+      "sqrt_J_se_delta_method": 0.0721222144335598,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 7.329197157977558e-12,
+      "refined_w_disagreement_rmse": 3.127841439725211e-09
+    },
+    {
+      "schedule": "LIP",
+      "theta": [
+        0.9999997543923463,
+        0.9997359752330152,
+        0.10040479331531303,
+        0.685587001261342
+      ],
+      "J": 89.81273473837803,
+      "sqrt_J": 9.476958095210616,
+      "A2": 1.4706104761138847,
+      "B": 284.0377668579674,
+      "B_se_delta_method": 2.1859037154009644,
+      "sqrt_J_se_delta_method": 0.04355938267259189,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 3.1165393671010997e-12,
+      "refined_w_disagreement_rmse": 1.2498481320320028e-09
+    }
+  ],
+  "first_supported_second_order_left_N": {
+    "LEAD": 32,
+    "BOUND": 32,
+    "LIP": 32
+  },
+  "phase": "post-fit",
+  "inputs": {
+    "config_sha256": "e36710b8325579e57005e0aba60d11da4ee52e53a2254c8f2e3b08060a603c9a",
+    "selections_sha256": "03e755941d048ea02917c231274307993495a88a69cf75b1be16200f476009c8",
+    "prefit_status_sha256": "4ff6123f1d2464279fb29b9996e980cce30b28e050baa712d8886ba04eef9507",
+    "prefit_arrays_sha256": "eb32d9ba33b79196a4e2242053185a2894f36d12bb1bf9891f6b87ff13549b64"
+  },
+  "elapsed_seconds": 19.846189800009597
+}

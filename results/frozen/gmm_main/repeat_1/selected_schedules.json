@@ -1,0 +1,857 @@
+{
+  "case": "GMM-MAIN",
+  "repeat": 1,
+  "schedules": {
+    "ORIGINAL": {
+      "method": "ORIGINAL",
+      "n_steps": null,
+      "theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "restart": null,
+      "selected_restart_optimizer_success": null,
+      "selection_status": "selected",
+      "validation_objective": null,
+      "calls": 0,
+      "objective_resolution_passed": true,
+      "offline_fit_seconds": 0.0,
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 1.0,
+        "min_beta_prime": 1.0,
+        "max_alpha_prime": -1.0,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 1.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      }
+    },
+    "LEAD": {
+      "method": "LEAD",
+      "n_steps": null,
+      "offline_fit_seconds": 135.80523710005218,
+      "offline_validation_seconds": 2.7083319000084884,
+      "offline_numerical_check_seconds": 1.9075234000338241,
+      "offline_reference_seconds": 0.0,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9995619612160453,
+        -0.9985546040914338,
+        -0.2391303321021532,
+        -1.0
+      ],
+      "restart": 2,
+      "selection_status": "selected",
+      "fit_objective": 10.078934309560832,
+      "validation_objective": 9.019385151205729,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 10.078934309560832,
+          "refined": 10.078934327485506,
+          "absolute_change": 1.792467330119507e-08,
+          "threshold": 0.0010078945244844564,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 9.019385151205729,
+          "refined": 9.019385165353198,
+          "absolute_change": 1.4147468974101685e-08,
+          "threshold": 0.0009019396255775932,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 118.89993834135122,
+          "identity_refined": 118.89993844984902,
+          "coarse_gain_vs_identity": 108.82100403179038,
+          "refined_gain_vs_identity": 108.82100412236352,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 96.40819471555814,
+          "identity_refined": 96.40819478888058,
+          "coarse_gain_vs_identity": 87.38880956435241,
+          "refined_gain_vs_identity": 87.38880962352738,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.4245445987590595,
+        "min_beta_prime": 0.26315846990522995,
+        "max_alpha_prime": -0.11119521638259619,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 2,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "BOUND": {
+      "method": "BOUND",
+      "n_steps": null,
+      "offline_fit_seconds": 76.55360210005892,
+      "offline_validation_seconds": 2.2067389999865554,
+      "offline_numerical_check_seconds": 1.3077770000090823,
+      "offline_reference_seconds": 0.0,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9999999977061906,
+        -0.47865064794133494,
+        0.4462953778802968,
+        0.4592534621974027
+      ],
+      "restart": 1,
+      "selection_status": "selected",
+      "fit_objective": 197.0466709669789,
+      "validation_objective": 202.2827200723268,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 197.0466709669789,
+          "refined": 197.04667483295844,
+          "absolute_change": 3.865979550710108e-06,
+          "threshold": 0.019704668575031753,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 202.2827200723268,
+          "refined": 202.28275060699647,
+          "absolute_change": 3.053466966207452e-05,
+          "threshold": 0.020228276169741922,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 311.8472765020164,
+          "identity_refined": 311.84778876169185,
+          "coarse_gain_vs_identity": 114.80060553503753,
+          "refined_gain_vs_identity": 114.8011139287334,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 318.4267687821861,
+          "identity_refined": 318.42732785786933,
+          "coarse_gain_vs_identity": 116.1440487098593,
+          "refined_gain_vs_identity": 116.14457725087286,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 0.9509047702084227,
+        "min_s_prime": 0.6118112879088856,
+        "min_beta_prime": 0.6954850615698763,
+        "max_alpha_prime": -0.19503616576099603,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 2.2938093646729385e-09,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 1,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "LIP": {
+      "method": "LIP",
+      "n_steps": null,
+      "offline_fit_seconds": 6.536788899975363,
+      "offline_validation_seconds": 0.18235209991689771,
+      "offline_numerical_check_seconds": 0.12145899998722598,
+      "offline_reference_seconds": 0.0,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9999999629756616,
+        0.9604197024704307,
+        0.035616659457300186,
+        0.5975354833512921
+      ],
+      "restart": 1,
+      "selection_status": "selected",
+      "fit_objective": 1.3009509456594572,
+      "validation_objective": 1.2842619574505711,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 1.3009509456594572,
+          "refined": 1.300952991961161,
+          "absolute_change": 2.046301703861886e-06,
+          "threshold": 0.00013009639093202176,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 1.2842619574505711,
+          "refined": 1.2842649790343892,
+          "absolute_change": 3.0215838180414067e-06,
+          "threshold": 0.00012842760694571238,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 1.8895740486798616,
+          "identity_refined": 1.8895800888303254,
+          "coarse_gain_vs_identity": 0.5886231030204043,
+          "refined_gain_vs_identity": 0.5886270968691643,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 1.8984230972516636,
+          "identity_refined": 1.8984286153336187,
+          "coarse_gain_vs_identity": 0.6141611398010924,
+          "refined_gain_vs_identity": 0.6141636362992295,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.4816574260088047,
+        "min_beta_prime": 0.7139780278388783,
+        "max_alpha_prime": -0.3764976710317925,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 3.702433837293739e-08,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 1,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "LEAD_TIME": {
+      "method": "LEAD_TIME",
+      "n_steps": null,
+      "offline_fit_seconds": 137.17489300004672,
+      "offline_validation_seconds": 2.8916038999450393,
+      "offline_numerical_check_seconds": 2.1469256000127643,
+      "offline_reference_seconds": 0.0,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        -0.09375658463330643,
+        -0.9999801676415739,
+        -0.09375658463330643,
+        -0.9999801676415739
+      ],
+      "restart": 0,
+      "selection_status": "selected",
+      "fit_objective": 19.52941995640311,
+      "validation_objective": 17.71822383319043,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 19.52941995640311,
+          "refined": 19.529420028474547,
+          "absolute_change": 7.207143681853267e-08,
+          "threshold": 0.0019529430945833604,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 17.71822383319043,
+          "refined": 17.718223889114228,
+          "absolute_change": 5.5923798925050505e-08,
+          "threshold": 0.0017718234979536961,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 118.89993834135122,
+          "identity_refined": 118.89993844984902,
+          "coarse_gain_vs_identity": 99.3705183849481,
+          "refined_gain_vs_identity": 99.37051842137447,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 96.40819471555814,
+          "identity_refined": 96.40819478888058,
+          "coarse_gain_vs_identity": 78.6899708823677,
+          "refined_gain_vs_identity": 78.68997089976635,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.3059742111163308,
+        "min_beta_prime": 0.3059742111163308,
+        "max_alpha_prime": -0.3059742111163308,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 1.9832358426064012e-05,
+        "time_only_max_abs_c_minus_one": 0.0,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 0,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:4": {
+      "method": "DIRECT_N",
+      "n_steps": 4,
+      "offline_fit_seconds": 0.3759676000336185,
+      "offline_validation_seconds": 0.0060900000389665365,
+      "offline_numerical_check_seconds": 0.00912080000853166,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9996564481022878,
+        -0.999887308631911,
+        -0.5059485533068526,
+        -1.0
+      ],
+      "restart": 0,
+      "selection_status": "selected",
+      "fit_objective": 0.1098426172159773,
+      "validation_objective": 0.0988896310120069,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.1098426172159773,
+          "refined": 0.10984261721597025,
+          "absolute_change": 7.049916206369744e-15,
+          "threshold": 1.0985353457502659e-05,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.0988896310120069,
+          "refined": 0.09888963101200107,
+          "absolute_change": 5.828670879282072e-15,
+          "threshold": 9.890072143473577e-06,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 1.242123394121077,
+          "identity_refined": 1.242123394121082,
+          "coarse_gain_vs_identity": 1.1322807769050998,
+          "refined_gain_vs_identity": 1.1322807769051118,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 1.1020417675770342,
+          "identity_refined": 1.1020417675770395,
+          "coarse_gain_vs_identity": 1.0031521365650273,
+          "refined_gain_vs_identity": 1.0031521365650384,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.5423675856486067,
+        "min_beta_prime": 0.1971661683293465,
+        "max_alpha_prime": -0.11101587639425786,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 0,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:8": {
+      "method": "DIRECT_N",
+      "n_steps": 8,
+      "offline_fit_seconds": 0.5320885999244638,
+      "offline_validation_seconds": 0.009409099991898984,
+      "offline_numerical_check_seconds": 0.01310629997169599,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 578,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 2,
+      "theta": [
+        0.999943819953545,
+        -1.0,
+        -0.41592284209803976,
+        -0.9998294050495308
+      ],
+      "restart": 0,
+      "selection_status": "selected",
+      "fit_objective": 0.032512478692311025,
+      "validation_objective": 0.028769418883231177,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.032512478692311025,
+          "refined": 0.03251247869230729,
+          "absolute_change": 3.733124920302089e-15,
+          "threshold": 3.2523396051363627e-06,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.028769418883231177,
+          "refined": 0.02876941888322803,
+          "absolute_change": 3.146788385421928e-15,
+          "threshold": 2.878050930596272e-06,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.34754696353715125,
+          "identity_refined": 0.34754696353715375,
+          "coarse_gain_vs_identity": 0.3150344848448402,
+          "refined_gain_vs_identity": 0.3150344848448465,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.28741873515583066,
+          "identity_refined": 0.28741873515583327,
+          "coarse_gain_vs_identity": 0.25864931627259946,
+          "refined_gain_vs_identity": 0.25864931627260523,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.5003161344045067,
+        "min_beta_prime": 0.21776020563832535,
+        "max_alpha_prime": -0.11096304648913412,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 0,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:16": {
+      "method": "DIRECT_N",
+      "n_steps": 16,
+      "offline_fit_seconds": 1.0227229000302032,
+      "offline_validation_seconds": 0.013637500000186265,
+      "offline_numerical_check_seconds": 0.01738540001679212,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9998707313864814,
+        -0.999817067907142,
+        -0.3834480588664616,
+        -1.0
+      ],
+      "restart": 0,
+      "selection_status": "selected",
+      "fit_objective": 0.008789167857768013,
+      "validation_objective": 0.0076866828540790855,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.008789167857768013,
+          "refined": 0.008789167857766015,
+          "absolute_change": 1.9984014443252818e-15,
+          "threshold": 8.80008521682235e-07,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.0076866828540790855,
+          "refined": 0.00768668285407739,
+          "absolute_change": 1.695692197767329e-15,
+          "threshold": 7.697773276812079e-07,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.0934016486837836,
+          "identity_refined": 0.09340164868378498,
+          "coarse_gain_vs_identity": 0.08461248082601559,
+          "refined_gain_vs_identity": 0.08461248082601897,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.07637373901990302,
+          "identity_refined": 0.0763737390199048,
+          "coarse_gain_vs_identity": 0.06868705616582393,
+          "refined_gain_vs_identity": 0.0686870561658274,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.4856196488005769,
+        "min_beta_prime": 0.22554723032458082,
+        "max_alpha_prime": -0.11099574467579737,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 0,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:32": {
+      "method": "DIRECT_N",
+      "n_steps": 32,
+      "offline_fit_seconds": 1.5695927999913692,
+      "offline_validation_seconds": 0.02763339999364689,
+      "offline_numerical_check_seconds": 0.025003999995533377,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9993499139773157,
+        -0.9864633817011933,
+        -0.3218360600832907,
+        -1.0
+      ],
+      "restart": 2,
+      "selection_status": "selected",
+      "fit_objective": 0.002305557153114808,
+      "validation_objective": 0.002033938236627158,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.002305557153114808,
+          "refined": 0.0023055571531137376,
+          "absolute_change": 1.07032438467769e-15,
+          "threshold": 2.3164745121700723e-07,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.002033938236627158,
+          "refined": 0.002033938236626251,
+          "absolute_change": 9.06826697066876e-16,
+          "threshold": 2.0450286593609396e-07,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.026681352191983115,
+          "identity_refined": 0.02668135219198389,
+          "coarse_gain_vs_identity": 0.024375795038868307,
+          "refined_gain_vs_identity": 0.024375795038870152,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.01975456742213634,
+          "identity_refined": 0.01975456742213733,
+          "coarse_gain_vs_identity": 0.017720629185509183,
+          "refined_gain_vs_identity": 0.017720629185511077,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.45879474046069585,
+        "min_beta_prime": 0.24103226431039207,
+        "max_alpha_prime": -0.11274579313199562,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 2,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:64": {
+      "method": "DIRECT_N",
+      "n_steps": 64,
+      "offline_fit_seconds": 3.1231914999661967,
+      "offline_validation_seconds": 0.05560620001051575,
+      "offline_numerical_check_seconds": 0.032535100006498396,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9996651963893859,
+        -0.9980591371656569,
+        -0.28686841084346504,
+        -1.0
+      ],
+      "restart": 1,
+      "selection_status": "selected",
+      "fit_objective": 0.0005917986437155732,
+      "validation_objective": 0.000525420889234812,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.0005917986437155732,
+          "refined": 0.0005917986437150024,
+          "absolute_change": 5.708324438136181e-16,
+          "threshold": 6.02716002771337e-08,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.000525420889234812,
+          "refined": 0.0005254208892343328,
+          "absolute_change": 4.79217360238593e-16,
+          "threshold": 5.365113119690213e-08,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.006645643919968892,
+          "identity_refined": 0.006645643919969354,
+          "coarse_gain_vs_identity": 0.006053845276253319,
+          "refined_gain_vs_identity": 0.006053845276254351,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.0049938213677741825,
+          "identity_refined": 0.004993821367774688,
+          "coarse_gain_vs_identity": 0.00446840047853937,
+          "refined_gain_vs_identity": 0.004468400478540356,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.44407048950459793,
+        "min_beta_prime": 0.2501964697671859,
+        "max_alpha_prime": -0.11124325039985572,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 1,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:128": {
+      "method": "DIRECT_N",
+      "n_steps": 128,
+      "offline_fit_seconds": 6.2601592999417335,
+      "offline_validation_seconds": 0.09333000000333413,
+      "offline_numerical_check_seconds": 0.0627117000403814,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9993762276105813,
+        -0.9983636169406125,
+        -0.26931958815763357,
+        -1.0
+      ],
+      "restart": 2,
+      "selection_status": "selected",
+      "fit_objective": 0.00015034507336891172,
+      "validation_objective": 0.0001338285271566696,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.00015034507336891172,
+          "refined": 0.00015034507336859969,
+          "absolute_change": 3.120333852413282e-16,
+          "threshold": 1.612624324249343e-08,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.0001338285271566696,
+          "refined": 0.00013382852715641353,
+          "absolute_change": 2.56061448086764e-16,
+          "threshold": 1.4491894989110203e-08,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.0016396286621814464,
+          "identity_refined": 0.0016396286621817107,
+          "coarse_gain_vs_identity": 0.0014892835888125346,
+          "refined_gain_vs_identity": 0.001489283588813111,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.0013360795489721355,
+          "identity_refined": 0.0013360795489723953,
+          "coarse_gain_vs_identity": 0.001202251021815466,
+          "refined_gain_vs_identity": 0.0012022510218159818,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.4368158355723841,
+        "min_beta_prime": 0.254900303248591,
+        "max_alpha_prime": -0.11124421406831292,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 2,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT_N:256": {
+      "method": "DIRECT_N",
+      "n_steps": 256,
+      "offline_fit_seconds": 10.504876400111243,
+      "offline_validation_seconds": 0.16426730004604906,
+      "offline_numerical_check_seconds": 0.10771589999785647,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9996560732287229,
+        -0.9980915755053577,
+        -0.25683527778343335,
+        -1.0
+      ],
+      "restart": 2,
+      "selection_status": "selected",
+      "fit_objective": 3.795833316288434e-05,
+      "validation_objective": 3.385938144497729e-05,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 3.795833316288434e-05,
+          "refined": 3.7958333162738694e-05,
+          "absolute_change": 1.4564900934627145e-16,
+          "threshold": 4.887569221907328e-09,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 3.385938144497729e-05,
+          "refined": 3.385938144485635e-05,
+          "absolute_change": 1.2094275234075802e-16,
+          "threshold": 4.4949804179544865e-09,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.00042445784213690453,
+          "identity_refined": 0.00042445784213704894,
+          "coarse_gain_vs_identity": 0.00038649950897402016,
+          "refined_gain_vs_identity": 0.00038649950897431024,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.00035122509909670755,
+          "identity_refined": 0.00035122509909683825,
+          "coarse_gain_vs_identity": 0.00031736571765173026,
+          "refined_gain_vs_identity": 0.0003173657176519819,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.43170931186028316,
+        "min_beta_prime": 0.25828972422233365,
+        "max_alpha_prime": -0.11124042475789794,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 2,
+      "restart_choice_agrees_under_refinement": true
+    },
+    "DIRECT16_TRANSFER": {
+      "method": "DIRECT16_TRANSFER",
+      "n_steps": 16,
+      "offline_fit_seconds": 1.0227229000302032,
+      "offline_validation_seconds": 0.013637500000186265,
+      "offline_numerical_check_seconds": 0.01738540001679212,
+      "offline_reference_seconds": 0.007379899965599179,
+      "calls": 600,
+      "nonfinite_calls": 0,
+      "optimizer_successes": 0,
+      "theta": [
+        0.9998707313864814,
+        -0.999817067907142,
+        -0.3834480588664616,
+        -1.0
+      ],
+      "restart": 0,
+      "selection_status": "selected",
+      "fit_objective": 0.008789167857768013,
+      "validation_objective": 0.0076866828540790855,
+      "objective_resolution_passed": true,
+      "objective_resolution": {
+        "fit": {
+          "coarse": 0.008789167857768013,
+          "refined": 0.008789167857766015,
+          "absolute_change": 1.9984014443252818e-15,
+          "threshold": 8.80008521682235e-07,
+          "passed": true
+        },
+        "validation": {
+          "coarse": 0.0076866828540790855,
+          "refined": 0.00768668285407739,
+          "absolute_change": 1.695692197767329e-15,
+          "threshold": 7.697773276812079e-07,
+          "passed": true
+        }
+      },
+      "gain_audit": {
+        "fit": {
+          "identity_coarse": 0.0934016486837836,
+          "identity_refined": 0.09340164868378498,
+          "coarse_gain_vs_identity": 0.08461248082601559,
+          "refined_gain_vs_identity": 0.08461248082601897,
+          "gain_disappeared": false
+        },
+        "validation": {
+          "identity_coarse": 0.07637373901990302,
+          "identity_refined": 0.0763737390199048,
+          "coarse_gain_vs_identity": 0.06868705616582393,
+          "refined_gain_vs_identity": 0.0686870561658274,
+          "gain_disappeared": false
+        }
+      },
+      "feasibility": {
+        "min_c": 1.0,
+        "min_s_prime": 0.4856196488005769,
+        "min_beta_prime": 0.22554723032458082,
+        "max_alpha_prime": -0.11099574467579737,
+        "endpoint_max_abs_error": 0.0,
+        "box_margin": 0.0,
+        "time_only_max_abs_c_minus_one": null,
+        "passed": true
+      },
+      "selected_restart_optimizer_success": false,
+      "selected_restart_optimizer_message": "Maximum number of function evaluations has been exceeded.",
+      "refined_validation_best_restart": 0,
+      "restart_choice_agrees_under_refinement": true,
+      "reuses": "DIRECT_N:16"
+    }
+  },
+  "frozen_utc": "2026-12-01T10:06:02.984842+00:00",
+  "fit_validation_sha256": "239ff3af9d5142a0c9472a7a757b22f817cc120d13b830a71a354fe755f03e20",
+  "practical_selection_sha256": "d2cdc448cc32475dea4d93a53a24799089df71edab8fde1618ee78fb7022f7fe",
+  "fit_seconds_total": 379.459120200132,
+  "elapsed_fit_calls_total": 6578,
+  "optimizer_successes": 2,
+  "optimizer_starts": 33
+}

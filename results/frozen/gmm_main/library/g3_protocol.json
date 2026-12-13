@@ -1,0 +1,70 @@
+{
+  "bank_sha256": "b9a64427d4de7659beb665222ef562f529881a271455806cefe9c726a1dd160b",
+  "validation_inputs_sha256": "4c5823bd794c6e10d8c545053a0fda70060faeda434a16ca42b5d6c5c4213ecc",
+  "diagnostic_seed": [
+    20261201,
+    1,
+    1,
+    0,
+    70
+  ],
+  "marginal_diagnostic_seed": [
+    20261201,
+    1,
+    1,
+    0,
+    170
+  ],
+  "bootstrap_seed": [
+    20261201,
+    1,
+    1,
+    0,
+    80
+  ],
+  "bootstrap_children": {
+    "trajectory": 0,
+    "marginal_shared_LIP_BOUND": 1
+  },
+  "bootstrap_resamples": 500,
+  "bootstrap_ci": 0.95,
+  "tie_multiplier": 1e-12,
+  "tie_rule": "either_criterion",
+  "diagnostic_samples": 2048,
+  "optional_diagnostic_enlargement_used": false,
+  "numerics": {
+    "aux_steps": 512,
+    "aux_refined_steps": 1024,
+    "lip_nodes": 128,
+    "lip_refined_nodes": 256,
+    "bound_steps": 1024,
+    "bound_refined_steps": 2048,
+    "quantile_xtol": 1e-12,
+    "quantile_rtol": 1e-12,
+    "reference_refined_xtol": 1e-14,
+    "reference_refined_rtol": 1e-14,
+    "ode_rtol": 2e-13,
+    "ode_atol": 2e-15,
+    "objective_rtol": 0.0001,
+    "objective_atol_scale": 1e-10,
+    "max_norm_factor": 1000000.0
+  },
+  "schedule": {
+    "bounds": [
+      -1,
+      1
+    ],
+    "quadrature": 64,
+    "refined_quadrature": 128
+  },
+  "budgets": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "bootstrap_time_chunk": 128
+}

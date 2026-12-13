@@ -1,0 +1,35 @@
+{
+  "bank_sha256": "b9a64427d4de7659beb665222ef562f529881a271455806cefe9c726a1dd160b",
+  "source_g3_protocol_sha256": "41ce2795736a52a81f94eb47db483976a28737ea062fef9b885c4e618b52207c",
+  "source_g3_selection_sha256": "6abe997b1b7b98e930dce4db5d45131d238bd026276830f2c3125e72133c8e06",
+  "validation_inputs_sha256": "4c5823bd794c6e10d8c545053a0fda70060faeda434a16ca42b5d6c5c4213ecc",
+  "budget": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "q_steps": 1024,
+  "q_check_steps": 2048,
+  "source_sha256": {
+    "q_module": "da221d30a0d57513f4e65fc97bb67dc33567c1d031a7b7a324008ed9431e8e42",
+    "second_rank": "56eedd4862fb70784837d29af4a7880cb74b398e1784edc700c712af06eb4174"
+  },
+  "schedule_quadrature_order": 64,
+  "bootstrap_resamples": 500,
+  "bootstrap_ci": 0.95,
+  "tie_multiplier": 1e-12,
+  "tie_rule": "either_criterion",
+  "validation_bootstrap_seed": [
+    20261201,
+    1,
+    1,
+    0,
+    80
+  ],
+  "validation_bootstrap_child": 2,
+  "diagnostic_bootstrap": "exact archived G3 trajectory weights",
+  "representative_case_policy": "greatest absolute diagnostic F_N difference per transition and N; first pair breaks ties",
+  "primary_score": "mean squared two-term endpoint prediction; strict order-N^-3 MSE is diagnostic only"
+}

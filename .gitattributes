@@ -1,0 +1,2 @@
+# Preserve archived line endings and padding to keep SHA-256 references valid.
+* -text whitespace=cr-at-eol,-blank-at-eof

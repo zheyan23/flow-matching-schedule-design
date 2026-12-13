@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "convergence_passed": true,
+  "samples": 2048,
+  "reference_coordinate_max_abs_dop853_difference": 4.665601238684758e-12,
+  "reference_rmse_dop853_difference": 1.504022758016886e-13,
+  "reference_floor_rmse": 2.2450638007955993e-13,
+  "resolved_second_order_intervals": {
+    "LEAD": 7,
+    "BOUND": 5,
+    "LIP": 4
+  },
+  "schedule_checks": [
+    {
+      "schedule": "LEAD",
+      "theta": [
+        0.9994399328358549,
+        -0.999441734730756,
+        -0.3558773683652175,
+        -0.9999612186779938
+      ],
+      "J": 8.598525094798845,
+      "sqrt_J": 2.9323241796907182,
+      "A2": 1.8129303023598702,
+      "B": 333.54355863803505,
+      "B_se_delta_method": 1.6221455351855316,
+      "sqrt_J_se_delta_method": 0.05760894081770692,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 1.0044214795684082e-11,
+      "refined_w_disagreement_rmse": 3.7393475366457244e-09
+    },
+    {
+      "schedule": "BOUND",
+      "theta": [
+        0.9999999237622358,
+        -0.5180576419582551,
+        0.43487356331409877,
+        0.42888964767097515
+      ],
+      "J": 114.37769872104647,
+      "sqrt_J": 10.694750989202435,
+      "A2": 1.7138737255554517,
+      "B": 197.8200924974219,
+      "B_se_delta_method": 1.8394497042012363,
+      "sqrt_J_se_delta_method": 0.22389745306044742,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 5.940402016662263e-12,
+      "refined_w_disagreement_rmse": 7.087776370270922e-09
+    },
+    {
+      "schedule": "LIP",
+      "theta": [
+        0.9999998431623858,
+        0.9995798415997017,
+        0.100040079799161,
+        0.6668356602316595
+      ],
+      "J": 200.4547074702021,
+      "sqrt_J": 14.15820283334725,
+      "A2": 1.1983726426413108,
+      "B": 275.1413706120236,
+      "B_se_delta_method": 3.5777191959138386,
+      "sqrt_J_se_delta_method": 1.0339227624117693,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 2.6752713937887216e-12,
+      "refined_w_disagreement_rmse": 1.1187691349471446e-08
+    }
+  ],
+  "first_supported_second_order_left_N": {
+    "LEAD": 32,
+    "BOUND": 128,
+    "LIP": 256
+  },
+  "phase": "post-fit",
+  "inputs": {
+    "config_sha256": "e9927e92b52cca40da5c290fe8d5ee4e7b901ddc3240ff0e0c49434d98673f58",
+    "selections_sha256": "5ac66a5a9341a638af2f59d28a599cb222ead091ec2d200c5c7031d993a4d387",
+    "prefit_status_sha256": "bb32f828631962e07f0c48bead46d66c19483c057164fe94b8a9cec2f059bbc1",
+    "prefit_arrays_sha256": "db3faf81a70b676727e63aa8aae2b3053d962a5d0db16a37b27363ccf1cb401c"
+  },
+  "elapsed_seconds": 18.264109300042037
+}

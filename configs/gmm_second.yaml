@@ -1,0 +1,13 @@
+# Extension settings frozen before observation. The parent G1/G2/G3 config stays intact.
+g1:
+  auxiliary_steps: [512, 1024, 2048]
+  max_auxiliary_steps: 4096
+  # Inherit NFE, float64, 5% floor, ±0.2 order slack and 3 consecutive intervals.
+  required_third_order_groups: [pre-fit, post-fit]
+ranking:
+  n_steps: [4, 8, 16, 32, 64]
+  q_steps: 1024
+  q_check_steps: 2048
+  direct_validation_bootstrap_child: 2
+  representative_case: max_absolute_diagnostic_F_N_gap_per_transition_and_budget
+  # Preserve G3 pairing, 500 resamples, 95% intervals and objective-wise tie scales.

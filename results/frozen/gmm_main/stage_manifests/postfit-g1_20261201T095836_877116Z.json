@@ -1,0 +1,198 @@
+{
+  "stage": "postfit-g1",
+  "repeat": null,
+  "started_utc": "2026-12-01T09:58:36.877116+00:00",
+  "status": "completed",
+  "config_sha256": "e9927e92b52cca40da5c290fe8d5ee4e7b901ddc3240ff0e0c49434d98673f58",
+  "plan_sha256": "ff6b1aa1627a43467a5c87995f8643de519fc51006c965b58bfdfd12e496cd34",
+  "prefit_status_sha256": "bb32f828631962e07f0c48bead46d66c19483c057164fe94b8a9cec2f059bbc1",
+  "source_sha256": {
+    "src/flow_schedule/__init__.py": "f0dfb77d7694450985716b595b2da2ca630bd4e45ed226979fa4965ebdf76ea1",
+    "src/flow_schedule/gmm.py": "af051884b5d981bc5274341964bd6d186197168de983498a9fa4f2da172ddbad",
+    "src/flow_schedule/objectives.py": "7f731364c2967d74fe2d198337cecd70dda4afea3c4c601428b1ca13062c3f4c",
+    "src/flow_schedule/protocol.py": "9e46fc052ad7c5710f9822a7235d0a43444471812716edee32699453d8517523",
+    "src/flow_schedule/schedule.py": "1c363cc85069bd4e39b88833abb9def118a19275e8abf27825001dda9ee7cc8e",
+    "experiments/g1.py": "01b13ba51799c0f52dd388c13e07d6ead3cf8ea37042da9d6338d8adbf11c49b",
+    "experiments/g2_audit.py": "ef55da12da814c08b27bdc70ddd8de9c20dd145476da6b54300ea6cc358f44a6",
+    "experiments/g2_eval.py": "1578099ab321b0a03a3bb8dfa656f1bed9f3f54a6658cb8e439d9b181462551f",
+    "experiments/g2_fit.py": "0045322feb5ba05df72be842b44e8ad32b2c637a2bff5e783b8e2ff254896ce7",
+    "experiments/g3.py": "aba49271d1ae5b57e4cf4ff647406b8722a008d27d62a7e40346916e2f8e781b",
+    "experiments/pilot.py": "6984f1ee2bfaa2e9a1d8c5fa82e506dea4e58ae9930f56b50a7be9ae2eecdfdb",
+    "experiments/run_formal.py": "83ea34e3cb579ae7cbd409719d48fa5dcfaf32803ca6a250182d7b08ec86dd3a",
+    "experiments/run_gmm.py": "7eb22da533ed5db2856ad27300589e0a338bc6cace2ac0bedf09cb968f00c301"
+  },
+  "python": "3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:58) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "logical_cpus": 16,
+  "dependencies": {
+    "PyYAML": "6.0.4",
+    "Pygments": "2.21.0",
+    "colorama": "0.4.6",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "25.3",
+    "pluggy": "1.7.0",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "chen_reference_head": "664c4e97814198e76d6027c46b157af5f5122ef6",
+  "seeds": {
+    "fit": [
+      20261201,
+      1,
+      1,
+      0,
+      10
+    ],
+    "validation": [
+      20261201,
+      1,
+      1,
+      0,
+      20
+    ],
+    "final_test": [
+      20261201,
+      1,
+      1,
+      0,
+      30
+    ],
+    "target": [
+      20261201,
+      1,
+      1,
+      0,
+      40
+    ],
+    "starts": [
+      20261201,
+      1,
+      1,
+      0,
+      50
+    ],
+    "sobol": [
+      20261201,
+      1,
+      1,
+      0,
+      60
+    ],
+    "ranking": [
+      20261201,
+      1,
+      1,
+      0,
+      70
+    ],
+    "g1": [
+      20261201,
+      1,
+      1,
+      0,
+      71
+    ],
+    "bootstrap": [
+      20261201,
+      1,
+      1,
+      0,
+      80
+    ],
+    "marginal_fit": [
+      20261201,
+      1,
+      1,
+      0,
+      110
+    ],
+    "marginal_validation": [
+      20261201,
+      1,
+      1,
+      0,
+      120
+    ],
+    "marginal_ranking": [
+      20261201,
+      1,
+      1,
+      0,
+      170
+    ],
+    "g1_marginal": [
+      20261201,
+      1,
+      1,
+      0,
+      171
+    ],
+    "pilot_fit": [
+      20261201,
+      1,
+      1,
+      0,
+      210
+    ],
+    "pilot_validation": [
+      20261201,
+      1,
+      1,
+      0,
+      220
+    ],
+    "pilot_holdout": [
+      20261201,
+      1,
+      1,
+      0,
+      230
+    ],
+    "profile": [
+      20261201,
+      1,
+      1,
+      0,
+      240
+    ],
+    "pilot_marginal_fit": [
+      20261201,
+      1,
+      1,
+      0,
+      310
+    ],
+    "pilot_marginal_validation": [
+      20261201,
+      1,
+      1,
+      0,
+      320
+    ],
+    "profile_marginal": [
+      20261201,
+      1,
+      1,
+      0,
+      340
+    ]
+  },
+  "finished_utc": "2026-12-01T09:58:55.659456+00:00"
+}

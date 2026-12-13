@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "process_peak_rss_mib": 97.390625,
+  "results": [
+    {
+      "scenario": "identity",
+      "candidate": "candidate_000",
+      "samples": 2048,
+      "rk4_steps": 1024,
+      "lead_median_seconds": 0.45515850000083447,
+      "second_median_seconds": 1.083468199998606,
+      "additional_median_seconds": 0.6283096999977715,
+      "second_to_lead_time_ratio": 2.3804195681210385,
+      "terminal_w_difference_rmse": 0.0,
+      "terminal_endpoint_difference_rmse": 0.0
+    },
+    {
+      "scenario": "archived_G3_LEAD",
+      "candidate": "candidate_064",
+      "samples": 2048,
+      "rk4_steps": 1024,
+      "lead_median_seconds": 0.48098900000331923,
+      "second_median_seconds": 1.126284099998884,
+      "additional_median_seconds": 0.6452950999955647,
+      "second_to_lead_time_ratio": 2.341600535544704,
+      "terminal_w_difference_rmse": 0.0,
+      "terminal_endpoint_difference_rmse": 0.0
+    }
+  ]
+}

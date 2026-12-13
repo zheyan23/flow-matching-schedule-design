@@ -1,0 +1,92 @@
+# Frozen before the pre-fit G1 and pilot observations.
+master_seed: 20261201
+experiment_code: 1
+case: {id: GMM-SYM, code: 0, p: 0.5, rho: 3.0}
+device: cpu
+dtype: float64
+metric: squared_euclidean
+sampler: forward_euler_left_endpoint
+schedule: {bounds: [-1, 1], quadrature: 64, refined_quadrature: 128}
+methods: [ORIGINAL, LIP, BOUND, LEAD, DIRECT_N, DIRECT16_TRANSFER, LEAD_TIME]
+numerics:
+  aux_steps: 512
+  aux_refined_steps: 1024
+  lip_nodes: 128
+  lip_refined_nodes: 256
+  # The preflight corner check exceeded tolerance at 512 subintervals.
+  bound_steps: 1024
+  bound_refined_steps: 2048
+  quantile_xtol: 1.0e-12
+  quantile_rtol: 1.0e-12
+  reference_refined_xtol: 1.0e-14
+  reference_refined_rtol: 1.0e-14
+  ode_rtol: 2.0e-13
+  ode_atol: 2.0e-15
+  objective_rtol: 1.0e-4
+  objective_atol_scale: 1.0e-10
+  max_norm_factor: 1.0e+6
+g1:
+  samples: 2048
+  # 2048 and 4096 are the plan's finer-grid checks on the same two schedules.
+  steps: [32, 64, 128, 256, 512, 1024, 2048, 4096]
+  ode_chunk_size: 64
+  vector_plot_steps: [32, 1024]
+  box_edge_probe: [-1, 1, 1, -1]
+  max_floor_fraction: 0.05
+  residual_order_tolerance: 0.2
+  consecutive_resolved_intervals: 3
+  roundoff_eps_multiplier: 32
+  prefit_nonidentity: first_scrambled_sobol_point
+ranking:
+  sobol_power: 6
+  retained_sobol: 63
+  add_identity: true
+  dedup_euclidean: 1.0e-10
+  bootstrap_resamples: 500
+  bootstrap_ci: 0.95
+  tie_multiplier: 1.0e-12
+  tied_pair_rule: either_criterion
+  empty_rate: null
+  diagnostic_samples: 2048
+  enlargement_threshold_unresolved_fraction: 0.30
+  enlarged_diagnostic_samples: 8192
+pilot:
+  fit_samples: 64
+  validation_samples: 128
+  holdout_samples: 256
+  n_steps: 16
+  start: [0, 0, 0, 0]
+  maxfev: 20
+  repeat: 0
+  xtol: 0.001
+  ftol: 0.00001
+formal:
+  fit_samples: 1024
+  validation_samples: 2048
+  test_samples: 10000
+  target_samples: 10000
+  n_steps: [4, 8, 16, 32, 64, 128, 256]
+  repeats: 3
+  starts: 3
+  maxfev: 200
+streams:
+  fit: 10
+  validation: 20
+  final_test: 30
+  target: 40
+  starts: 50
+  sobol: 60
+  ranking: 70
+  g1: 71
+  bootstrap: 80
+  marginal_fit: 110
+  marginal_validation: 120
+  marginal_ranking: 170
+  g1_marginal: 171
+  pilot_fit: 210
+  pilot_validation: 220
+  pilot_holdout: 230
+  profile: 240
+  pilot_marginal_fit: 310
+  pilot_marginal_validation: 320
+  profile_marginal: 340

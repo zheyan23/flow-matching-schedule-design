@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "convergence_passed": true,
+  "samples": 2048,
+  "reference_coordinate_max_abs_dop853_difference": 9.636735853746359e-13,
+  "reference_rmse_dop853_difference": 1.3176347086062423e-13,
+  "reference_floor_rmse": 3.8386924669971806e-13,
+  "resolved_second_order_intervals": {
+    "identity": 3,
+    "sobol_000": 3
+  },
+  "schedule_checks": [
+    {
+      "schedule": "identity",
+      "theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "J": 5140.811599315317,
+      "sqrt_J": 71.69945327068622,
+      "A2": 3.4940664535734274,
+      "B": 373540783.1221624,
+      "B_se_delta_method": 3941366.073408919,
+      "sqrt_J_se_delta_method": 34.096996641795656,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 2.4321509556513226e-10,
+      "refined_w_disagreement_rmse": 1.2504972936151613e-05
+    },
+    {
+      "schedule": "sobol_000",
+      "theta": [
+        -0.7626279406249523,
+        0.6341863740235567,
+        0.48911828733980656,
+        -0.6465031448751688
+      ],
+      "J": 6717.204959057386,
+      "sqrt_J": 81.95855635049574,
+      "A2": 6.372034623639355,
+      "B": 735307492.4620422,
+      "B_se_delta_method": 5694511.682708909,
+      "sqrt_J_se_delta_method": 37.34701330506659,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 1.483221876715595e-09,
+      "refined_w_disagreement_rmse": 0.0001109148164444116
+    },
+    {
+      "schedule": "box_edge",
+      "theta": [
+        -1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "J": 18510.47516882557,
+      "sqrt_J": 136.05320712436577,
+      "A2": 10.05674247571635,
+      "B": 1632145081.7093356,
+      "B_se_delta_method": 14331244.84179021,
+      "sqrt_J_se_delta_method": 62.00991299388339,
+      "bound_check": true,
+      "augmented_endpoint_rmse": 2.92710319546922e-09,
+      "refined_w_disagreement_rmse": 0.00034845817029477796
+    }
+  ],
+  "first_supported_second_order_left_N": {
+    "identity": 32768,
+    "sobol_000": 32768
+  },
+  "phase": "pre-fit",
+  "inputs": null,
+  "elapsed_seconds": 263.6328245999757
+}

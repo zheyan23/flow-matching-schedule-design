@@ -1,0 +1,15 @@
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+/build/
+/dist/
+/runs/
+/checkpoints/ac32/*
+!/checkpoints/ac32/zenodo-15708250.json
+/references/GenerativeDynamics-NumericalDesign/
+.DS_Store
+Thumbs.db
