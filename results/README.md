@@ -19,6 +19,10 @@ MAIN's `g3` stage builds the candidate library and measures bound looseness. SEC
 
 `frozen/` holds full-precision selections, starting points, seed tuples, the MAIN library, run manifests, and per-start optimizer traces. The AC32 NPZ contains per-sample endpoints, errors, and scores. Full reruns rebuild the larger reference, trajectory, bootstrap, and integration caches. [Run artifacts](frozen/)
 
-### Table B.4 timing
+### Timing and rounding
 
-The `DIRECT_N` “With checks” values retain 0.014–0.017 s of shared calibration reference construction per repeat. The report text describes both methods' totals as excluding it. Removing that cost would change the displayed SYM upper endpoint from 27.8 s to 27.7 s. [Per-stage costs](report_data/gmm/g2_costs.csv)
+Table B.4 includes shared calibration reference construction once per repeat in the `DIRECT_N` “With checks” column (0.014–0.017 s). The SYM upper endpoint rounds from 27.7574 s to 27.8 s. [Per-stage costs](report_data/gmm/g2_costs.csv)
+
+At 16 NFE, the AC32 RMSE reduction from ORIGINAL to LEAD is 9.8488%, which the report rounds to 9.8%. [AC32 summary](report_data/ac32/summary.csv)
+
+The report gives 35.5% for the largest HARD `DIRECT_N` gain in the final 20% of objective calls. The saved audit value is 35.44685%, which rounds directly to 35.4% at one decimal place. [Optimizer audit](report_data/gmm/g2_optimizer_audit.csv)
