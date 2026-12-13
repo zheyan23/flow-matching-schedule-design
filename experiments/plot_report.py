@@ -196,27 +196,27 @@ def ac32_results(data):
                            "candidate", range(17))
         # AC32 stores both objectives as averages per spatial coordinate.
         x, y = column(rows, "scaled_F_N"), column(rows, "J")
-        axis.plot([0, 65], [0, 65], "--", color="#a3abb3", linewidth=0.85)
+        axis.plot([0, 65], [0, 65], "--", color="#a0a5aa", linewidth=0.8)
         axis.scatter(x, y, s=13, color="#808b96", edgecolors="white", linewidths=0.3)
         lead, direct = np.argmin(y), np.argmin(x)
         for rank, method, marker, size in ((direct, "DIRECT_N", "D", 53), (lead, "LEAD", "o", 45)):
             axis.scatter(x[rank], y[rank], marker=marker, s=size, facecolors="none",
                          edgecolors=COLORS[method], linewidth=1.15, zorder=4)
         if lead == direct:
-            markers = [(lead, r"$\min\bar J=\min\bar F_N$", (15, -10), "0.35")]
+            markers = [(lead, r"$\min\,\overline{J}=\min\,\overline{F}_N$", (15, -10), "0.35")]
         else:
-            markers = [(lead, r"$\min\bar J$", (14, 10), COLORS["LEAD"]),
-                       (direct, r"$\min\bar F_N$", (15, -14), COLORS["DIRECT_N"])]
+            markers = [(lead, r"$\min\,\overline{J}$", (14, 10), COLORS["LEAD"]),
+                       (direct, r"$\min\,\overline{F}_N$", (15, -14), COLORS["DIRECT_N"])]
         for rank, label, offset, color in markers:
             axis.annotate(label, (x[rank], y[rank]), xytext=offset, textcoords="offset points",
                           color=color, fontsize=7, arrowprops={"arrowstyle": "-", "color": color,
                                                               "lw": 0.55, "shrinkB": 3})
         correlation = spearmanr(x, y).statistic
-        axis.text(0.96, 0.96, rf"$\rho_S={correlation:.3f}$", transform=axis.transAxes,
+        axis.text(0.96, 0.985, rf"$\rho_S={correlation:.3f}$", transform=axis.transAxes,
                   ha="right", va="top")
-        axis.set(xlabel=r"$4N^2\bar F_N$", title=rf"({letter}) Calibration, $N={nfe}$",
+        axis.set(xlabel=r"$4N^2\overline{F}_N$", title=rf"({letter}) Calibration, $N={nfe}$",
                  xlim=(0, 65), ylim=(0, 96), yticks=(0, 30, 60, 90))
-    cal16.set_ylabel(r"$\bar J$")
+    cal16.set_ylabel(r"$\overline{J}$")
     cal64.tick_params(labelleft=False)
     return figure
 
@@ -243,8 +243,9 @@ def schedule_shapes(data):
                 axis.plot(time, values, color=COLORS[method], linestyle=style, label=label, linewidth=1.5)
             if case == "MAIN" and method == "LEAD":
                 ideal_scale = ((1 - schedule.s)**2 + schedule.s**2) ** -0.5
-                scale_axis.plot(time, ideal_scale, color="0.26", linestyle=":",
-                                linewidth=0.9, label="Ideal scale")
+                scale_axis.plot(time, ideal_scale, color="0.25", linewidth=1.1,
+                                linestyle=(0, (0, 3.2 / 1.1)), dash_capstyle="round",
+                                label="Ideal scale")
         time_axis.set(ylabel=case + "\n" + r"Base time $s(t)$", ylim=(-0.03, 1.03),
                       yticks=np.linspace(0.0, 1.0, 6))
         scale_axis.set_ylabel(r"Scale $c(t)$")
