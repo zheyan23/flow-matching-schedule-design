@@ -2,7 +2,7 @@
 
 MAIN, SYM, and HARD run on CPU in float64. Use the setup in the [README](../README.md) and run commands from the repository root.
 
-The report defines the schedule family in Appendix B.2 and lists the objective solvers in Table B.1. LIP uses the averaged squared Lipschitz criterion of Chen et al., and BOUND uses scalar propagation estimates motivated by Shaul et al. [Final report](../report/Directional_Schedule_Design.pdf) · [Chen et al.](https://arxiv.org/abs/2509.01629v3) · [Shaul et al.](https://arxiv.org/abs/2310.19075)
+The [schedule implementation](../src/flow_schedule/schedule.py) corresponds to Appendix B.2. The [configurations](../configs/) contain the solver settings for Table B.1. LIP uses the averaged squared Lipschitz criterion of Chen et al., and BOUND uses scalar propagation estimates motivated by Shaul et al. [Chen et al.](https://arxiv.org/abs/2509.01629v3) · [Shaul et al.](https://arxiv.org/abs/2310.19075)
 
 ## Refit and evaluate
 

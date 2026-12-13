@@ -6,8 +6,6 @@ We study whether changing time and scale along a fixed flow can make forward Eul
 
 LEAD chooses a schedule using the leading term of the global Euler error expansion. On three Gaussian mixtures, we compare it with the identity schedule, LIP, BOUND, and direct finite-step fitting. On MAIN, we also test a second-order correction. The AC32 experiment uses a pretrained Allen–Cahn model and reports spatially averaged endpoint RMSE.
 
-[Final report](report/Directional_Schedule_Design.pdf)
-
 ## Setup
 
 The package requires Python 3.11 or later. Offline installation and tests were verified with Python 3.13.11. From the repository root, run these commands in Bash.
